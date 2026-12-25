@@ -18,19 +18,19 @@
 
     <!-- Колонка 1 -->
     <text x="8" y="20" class="title">написано кода</text>
-    <text x="260" y="20" class="txt-dim" text-anchor="end">обновлено · 24.12.2026</text>
-    <text x="8" y="62" class="hero">62,603</text>
-    <text x="104" y="61" class="sub">строк · 257 файлов</text>
+    <text x="260" y="20" class="txt-dim" text-anchor="end">обновлено · 25.12.2026</text>
+    <text x="8" y="62" class="hero">69,265</text>
+    <text x="104" y="61" class="sub">строк · 269 файлов</text>
 
-    <rect x="8" y="92" width="176" height="6" rx="3" fill="#e6edf3"/><rect x="187" y="92" width="46" height="6" rx="3" fill="#8b949e"/><rect x="236" y="92" width="6" height="6" rx="3" fill="#484f58"/><rect x="245" y="92" width="6" height="6" rx="3" fill="#30363d"/>
+    <rect x="8" y="92" width="165" height="6" rx="3" fill="#e6edf3"/><rect x="176" y="92" width="58" height="6" rx="3" fill="#8b949e"/><rect x="237" y="92" width="6" height="6" rx="3" fill="#484f58"/><rect x="246" y="92" width="6" height="6" rx="3" fill="#30363d"/>
     
             <circle cx="12" cy="116" r="3.5" fill="#e6edf3"/>
             <text x="21" y="120" class="txt-main">python</text>
-            <text x="120" y="120" class="txt-dim" text-anchor="end">76%</text>
+            <text x="120" y="120" class="txt-dim" text-anchor="end">71%</text>
         
             <circle cx="136" cy="116" r="3.5" fill="#8b949e"/>
             <text x="145" y="120" class="txt-main">qml</text>
-            <text x="244" y="120" class="txt-dim" text-anchor="end">20%</text>
+            <text x="244" y="120" class="txt-dim" text-anchor="end">25%</text>
         
             <circle cx="12" cy="138" r="3.5" fill="#484f58"/>
             <text x="21" y="142" class="txt-main">shell</text>
@@ -49,15 +49,15 @@
     <!-- Колонка 3 -->
     <text x="604" y="20" class="title">импульс · 7 дней</text>
     
-            <circle cx="607" cy="50" r="3" fill="#f85149"/>
+            <circle cx="607" cy="50" r="3" fill="#39d353"/>
             <text x="617" y="54" class="txt-proj">quickshell</text>
-            <text x="762" y="54" class="txt-dim" text-anchor="end">8.6k</text>
-            <text x="832" y="54" class="delta-down" text-anchor="end">-2,958</text>
+            <text x="762" y="54" class="txt-dim" text-anchor="end">15.2k</text>
+            <text x="832" y="54" class="delta-up" text-anchor="end">+3,697</text>
         
             <circle cx="607" cy="76" r="3" fill="#f85149"/>
             <text x="617" y="80" class="txt-proj">hypr</text>
-            <text x="762" y="80" class="txt-dim" text-anchor="end">756</text>
-            <text x="832" y="80" class="delta-down" text-anchor="end">-444</text>
+            <text x="762" y="80" class="txt-dim" text-anchor="end">763</text>
+            <text x="832" y="80" class="delta-down" text-anchor="end">-437</text>
         
             <circle cx="607" cy="102" r="3" fill="#f85149"/>
             <text x="617" y="106" class="txt-proj">fastfetch</text>
